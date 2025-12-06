@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<body>
+    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website SDN Parapat</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  width: 1500px;   
+  height: 768px;   
+  overflow: auto;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eee9df;
+  color: white;
+}
+.top-bar {
+  background: #a35139;
+  color: white;
+  padding: 5px 20px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.social-icons a {
+  color: white;
+  margin-left: 15px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #a35139;
+  transform: translateY(-5px);
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url(guru.png);
+  background-size: cover;
+  background-position: top;
+  height: 400px;
+  padding: 0px 20px;
+  margin: 20px;
+  border-radius: 10px;
+  opacity: 0;
+    animation: fadeDown 1s ease forwards;
+}
+
+
+.logo {
+  position:absolute;
+  padding-left: 470px;
+  padding-top: 60px;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 200px;
+  height: 170px;
+  padding-left: 130px;
+}
+
+.logo .text h3 {
+  position: relative;
+  margin: 5px;
+  padding-left: 100px;
+  color: #eee9df;
+  font-size: 24px;
+  text-align: center;
+}
+
+.logo .text p {
+  margin: 0;
+   padding-left: 100px;
+  color: #eee9df;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  padding-left: 400px;
+  margin-top: -280px;
+}
+
+.nav-links a {
+  color: #eee9df;
+  text-shadow: #1b2632;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #eee9df;
+  text-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+.badge {
+  width: 60px;
+  height: 60px;
+}
+
+.judul {
+  text-align: center;
+  margin-top: 20px;
+  color: #a35139;
+  flex-wrap: wrap;
+  font-size: 35px;
+  opacity: 0;
+  animation: fadeDown 2s ease forwards;
+
+}
+
+.nama {
+  
+      width: 700px;
+      height: 750px;
+      text-align: center;
+      border-radius: 20px;
+      color: #f6e9d9;
+      background-color: #a35139;
+      font-weight: bolder;
+      font-size: 22px;
+      line-height: 35px;
+      padding: 20px 20px;
+      margin-left: 380px;
+      opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 1.1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+footer {
+  background-color: #a35139;
+  color: #ccc;
+  padding: 40px 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-info {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+  margin-left: 30px;
+}
+
+.footer-info h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-info p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.footer-info i {
+  color: gray;
+  margin-right: 10px;
+}
+
+.footer-info a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-info a:hover {
+  text-decoration: underline;
+}
+
+.location-card {
+  flex: 0;
+  min-width: 1200px;
+  height: 340px;
+  text-align: center;
+  margin-left: 80px;
+  background-color:#ffb162;
+  border: 1px solid #ffb162;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #1b2632;
+  transition: all 0.3s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  background-color: #ffb162;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+.card-content {
+  padding: 30px;
+  height: 120px;
+  background-image: url(maps.png);
+  background-size: cover;
+  border-radius: 10px;
+}
+
+.card-content h4 {
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.watermark {
+    position:relative;
+    top: 280px;
+    left: 0px;
+    font-size: 12px;
+    color: #f6e9d9; 
+    opacity: 0.5; 
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+<body>
+
+   <div class="top-bar">
+    <span>📞 ( 021 ) 5913694</span>
+    <span>✉️ sdnparapat4tangerangkota@gmail.com</span>
+  
+  </div>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</div>
+  <nav class="navbar">
+    
+    <div class="logo">
+      <img src="kemen.svg" alt="Logo Sekolah">
+      <div class="text">
+        <h3>SD Negeri Parapat 4</h3>
+        <p>Tangerang</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="About.html">Tentang Kami</a></li>
+      <li><a href="Visi misi.html">Visi & Misi</a></li>
+      <li><a href="Prestasi.html">Prestasi</a></li>
+      <li><a href="Daftar Guru.html">Daftar Guru</a></li>
+   </ul>
+  </nav>
+
+  
+  <h2 class="judul">DAFTAR GURU SDN PARAPAT 4</h2>
+
+<div class="nama">
+      <h2 class="top">Daftar Nama Guru</h2>
+      <ol>
+        <li>LUSI OKTAVIANTI,S.Pd, M.Pd _Kepsek</li>
+        <li>Hj. DEDEH SUGIARTI, S.Pd</li>
+        <li>DEDE SRI HARTATI, S.Pd</li>
+         <li>EEN HAERIYAH, S.Pd</li>
+          <li>ANNISA FUJI ANGGRAENI,S.Pd</li>
+           <li>AHMAD TAUFIK, S.Pd</li>
+            <li>SRI ENI, S.Pd</li>
+             <li>MUHAMMAD MURSIN,S.Pd</li>
+              <li>ENAH, S.Pd</li>
+               <li>NURBAETY, S.Pd</li>
+               <li>DINNIE DWI APRILIANI,S.Pd</li>
+               <li>OKI LIDYA, S.Pd</li>
+               <li>MUTHYA KARIEMA FAJRIN, S.Pd</li>
+               <li>NURMAN, S.Pd.I</li>
+               <li>SALSABILA K., S.Pd, M.Pd</li>
+               <li>DEDI FUADI ( TENDIK )</li>
+               <li>M. YUSUP ( PENJAGA )</li>
+               <li>NAUFAL ( TU )</li>
+               
+      </ol>
+    </div>
+</nav>
+
+  <div style="min-height: 20vh;"></div>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <h3>SD Negeri Parapat 4 </h3>
+        <p><i class="fas fa-map-marker-alt"></i> Jl. Parapat Raya No. I Kav. I Perumnas II, Tangerang</p>
+        <p><i class="fas fa-phone-alt"></i> ( 021 ) 5913 694</p>
+        <p><i class="fas fa-envelope"></i>sdnparapat4tangerangkota@gmail.com</p>
+        <p class="watermark">Queen Zhakyla </p>
+      </div>
+       <div class="location-card">
+         <h4>LOCATION</h4>
+        <a href=https://maps.app.goo.gl/iUe2MZ7aEpYH7kC86
+         target="_blank"
+         class="location-card">
+        <div class="card-content">
+          <i class="map-marked-alt"></i>
+    </div>
+
+  </footer>
+</body>
+</html>

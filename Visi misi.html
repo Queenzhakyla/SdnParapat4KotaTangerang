@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<body>
+    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website SDN Parapat</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  width: 1500px;   
+  height: 768px;   
+  overflow: auto;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eee9df;
+  color: white;
+}
+.top-bar {
+  background: #a35139;
+  color: white;
+  padding: 5px 20px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.social-icons a {
+  color: white;
+  margin-left: 15px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #a35139;
+  transform: translateY(-5px);
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url(SDN.webp);
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  padding: 0px 20px;
+  margin: 20px;
+  border-radius: 10px;
+  opacity: 0;
+    animation: fadeDown 1s ease forwards;
+}
+
+
+.logo {
+  position:absolute;
+  padding-left: 470px;
+  padding-top: 60px;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 200px;
+  height: 170px;
+  padding-left: 130px;
+}
+
+.logo .text h3 {
+  position: relative;
+  margin: 5px;
+  padding-left: 100px;
+  color: #eee9df;
+  font-size: 24px;
+  text-align: center;
+}
+
+.logo .text p {
+  margin: 0;
+   padding-left: 100px;
+  color: #eee9df;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  padding-left: 400px;
+  margin-top: -280px;
+}
+
+.nav-links a {
+  color: #eee9df;
+  text-shadow: #1b2632;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #eee9df;
+  text-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+.badge {
+  width: 60px;
+  height: 60px;
+}
+
+/* Judul */
+.judul {
+  text-align: center;
+  margin-top: 20px;
+  color: #a35139;
+  flex-wrap: wrap;
+  font-size: 35px;
+  opacity: 0;
+  animation: fadeDown 2s ease forwards;
+
+}
+
+.visi {
+    max-width: 600px;
+    display: flex;
+  text-align: left;
+  background-color: #a35139;
+  border-radius: 12px;
+  align-items: left;
+  padding: 20px 30px;
+  gap: 20px;
+  margin: 50px;
+  color: #f6e9d9;
+  flex-wrap: wrap;
+  font-size: 24px;
+  opacity: 0,5;
+  animation: fadeDown 3s ease forwards;
+
+}
+
+.misi {
+    display: flex;
+    max-width: 600px;
+  text-align: left;
+  background-color: #a35139;
+  border-radius: 12px;
+  align-items: left;
+  padding: 20px 30px;
+  gap: 20px;
+  margin: 50px;
+  color: #f6e9d9;
+  flex-wrap: wrap;
+  font-size: 24px;
+  opacity: 0,5;
+  animation: fadeDown 4s ease forwards;
+
+}
+
+.image-content img {
+  position: absolute;
+    width: 650px;
+    margin-top: -310px;
+    padding-left: 800px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    animation: fadeDown 3s ease forwards;
+}
+
+ ol {
+      list-style: decimal;
+      padding-left: 20px;
+    }
+   
+    li {
+      margin-bottom: 50px;
+      line-height: 1.2;
+    }
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 40px auto;
+  flex-wrap: wrap;
+  max-width: 900px;
+
+}
+
+.card {
+  width: 280px;
+  background-color: #ffb162;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  overflow: hidden;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-text {
+  padding: 15px;
+}
+
+.card-text h3 {
+  color: #eee9df;
+  margin: 0 0 10px 0;
+}
+
+.card-text p {
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+footer {
+  background-color: #a35139;
+  color: #ccc;
+  padding: 40px 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-info {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+  margin-left: 30px;
+}
+
+.footer-info h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-info p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.footer-info i {
+  color: gray;
+  margin-right: 10px;
+}
+
+.footer-info a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-info a:hover {
+  text-decoration: underline;
+}
+
+.location-card {
+  flex: 0;
+  min-width: 1200px;
+  height: 340px;
+  text-align: center;
+  margin-left: 80px;
+  background-color:#ffb162;
+  border: 1px solid #ffb162;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #1b2632;
+  transition: all 0.3s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  background-color: #ffb162;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+.card-content {
+  padding: 30px;
+  height: 120px;
+  background-image: url(maps.png);
+  background-size: cover;
+  border-radius: 10px;
+}
+
+.card-content h4 {
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.watermark {
+    position:relative;
+    top: 280px;
+    left: 0px;
+    font-size: 12px;
+    color: #f6e9d9; 
+    opacity: 0.5; 
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+<body>
+
+   <div class="top-bar">
+    <span>📞 ( 021 ) 5913694</span>
+    <span>✉️ sdnparapat4tangerangkota@gmail.com</span>
+  
+  </div>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</div>
+  <nav class="navbar">
+    
+    <div class="logo">
+      <img src="kemen.svg" alt="Logo Sekolah">
+      <div class="text">
+        <h3>SD Negeri Parapat 4</h3>
+        <p>Tangerang</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="About.html">Tentang Kami</a></li>
+      <li><a href="Visi misi.html">Visi & Misi</a></li>
+      <li><a href="Prestasi.html">Prestasi</a></li>
+      <li><a href="Daftar Guru.html">Daftar Guru</a></li>
+   </ul>
+  </nav>
+
+  
+  <h2 class="judul">VISI & MISI SDN PARAPAT 4</h2>
+
+  <div class="visi">
+  <h4>Visi</h4>
+  <div>
+  <p>Terwujudnya peserta didik yang akhlakul karimah, berprestasi dan cinta lingkungan</p>
+  </div>
+</div>
+
+<div class="image-content">
+        <img src="visi.png" alt="Foto Sekolah">
+    </div>
+    
+<div class="misi">
+  <h4>Misi</h4>
+  <ol>
+    <li>Mewujudkan generasi yang ber takwa kepada Tuhan Yang Maha Esa melalui kegiatan keagamaan</li>
+    <li>Mewujudkan peserta didik yang berperilaku santun dalam kehidupan sehari-hari melalui gerakan 5S (Senyum,Sapa, Salam, Santun dan Sopan)</li>
+    <li>Mewujudkan kualitas dan efektivitas proses belajar mengajar melalui pembelajaran berdiferensiasi berbasis kontekstual</li>
+    <li>Mewujudkan peningkatan prestasi akademik dan non akademik melalui kegiatan ekstrakurikuler</li>
+    <li>Mewujudkan pembiasaan berbudaya disiplin bagi seluruh warga sekolah melalui pembiasaan program Bahasa dan bulan bahasa</li>
+    <li>Menciptakan lingkungan sekolah Aman, Bersih, Indah, Rindang dan Asri melalui kegiatan membawa bekal sekolah menggunakan tumbler , dan gerakan operasi semut saat istirahat dan 5 menit sebelum pulang sekolah</li>
+    <li>Mewujudkan perlindungan dan pengelolaan Lingkungan hidup melalui komunitas Green and Clean School (GCC)</li>
+    <li>Mewujudkan peningkatan kemampuan literasi melalui Gerakan Literasi Sekolah</li>
+  </ol>
+</div>
+
+
+  <div style="min-height: 20vh;"></div>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <h3>SD Negeri Parapat 4 </h3>
+        <p><i class="fas fa-map-marker-alt"></i> Jl. Parapat Raya No. I Kav. I Perumnas II, Tangerang</p>
+        <p><i class="fas fa-phone-alt"></i> ( 021 ) 5913 694</p>
+        <p><i class="fas fa-envelope"></i>sdnparapat4tangerangkota@gmail.com</p>
+        <p class="watermark">Queen Zhakyla </p>
+      </div>
+       <div class="location-card">
+         <h4>LOCATION</h4>
+        <a href=https://maps.app.goo.gl/iUe2MZ7aEpYH7kC86
+         target="_blank"
+         class="location-card">
+        <div class="card-content">
+          <i class="map-marked-alt"></i>
+    </div>
+
+  </footer>
+</body>
+</html>
+ 
